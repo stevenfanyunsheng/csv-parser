@@ -1,0 +1,7 @@
+# 输出文件
+*.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
